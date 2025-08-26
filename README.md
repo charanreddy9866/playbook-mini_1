@@ -1,48 +1,30 @@
-# Welcome to your Expo app 👋
+# Playbook Mini – React Native + Expo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A small demo app inspired by **Playbook**.  
+It demonstrates **React Native fundamentals**: REST API integration, navigation, local persistence, and delightful UX.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Features
+- 📱 Events list (fetched from API)
+- 🔎 Search events
+- ❤️ Favorite/unfavorite with local persistence (AsyncStorage)
+- 🔄 Pull-to-refresh
+- 🗄️ Simple offline cache
+- 📂 Navigation between list and details
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🛠 Tech Stack
+- [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/)  
+- [React Navigation](https://reactnavigation.org/)  
+- [Axios](https://axios-http.com/) for API requests  
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/) for persistence  
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 📂 Project Structure
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
 
 Join our community of developers creating universal apps.
 
